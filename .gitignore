@@ -1,0 +1,22 @@
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+
+# Environment
+.env
+.env.*.local
+
+# Dependencies
+vendor/
+node_modules/
+
+# Laravel & Testing
+backend/storage/*.key
+backend/public/hot
+backend/public/storage
+.phpunit.result.cache
+*.log
+
+# Frontend build
+frontend/dist/
