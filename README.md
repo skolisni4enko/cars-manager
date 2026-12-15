@@ -1,5 +1,7 @@
 # Cars Manager
 
+[![CI](https://github.com/skolisni4enko/cars-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/skolisni4enko/cars-manager/actions/workflows/ci.yml)
+
 Full-stack Laravel + React app for managing **Manufacturers**, **Dealers**, and **Cars**, with CRUD for all entities and live server-side filtering on the **All Cars** and **All Dealers** pages.
 
 ## Stack
